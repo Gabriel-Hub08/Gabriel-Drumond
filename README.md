@@ -37,10 +37,6 @@ Aqui estão as principais linguagens, frameworks e ferramentas que utilizo no me
 
 ---
 
-## 🚀 Projetos em Destaque
-
-> *Dica: Substitua os links e descrições abaixo pelos seus repositórios reais quando quiser!*
-
 | Projeto | Descrição | Tecnologias | Repositório |
 | :--- | :--- | :---: | :---: |
 | **API RESTful Gerenciadora** | Sistema back-end estruturado com conteinerização para gestão de dados. | `Node.js` `Docker` `JS` | [Ver Código](#) |
@@ -50,14 +46,6 @@ Aqui estão as principais linguagens, frameworks e ferramentas que utilizo no me
 
 ---
 
-## 📊 Estatísticas no GitHub
-
-> ⚠️ **Importante:** Substitua `SEU-USUARIO` nos links abaixo pelo seu nome de usuário exato do GitHub para que os gráficos carreguem automaticamente!
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens Mais Usadas" />
-</div>
 
 ---
 
